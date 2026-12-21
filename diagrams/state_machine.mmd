@@ -1,0 +1,7 @@
+stateDiagram-v2
+    [*] --> Active
+    Active --> Maintenance : sensor_drift / scheduled_check
+    Maintenance --> Active : calibrated_ok
+    Active --> Offline : comms_lost
+    Offline --> Maintenance : dispatch_field_team
+    Offline --> Active : link_restored

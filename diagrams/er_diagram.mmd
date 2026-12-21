@@ -1,0 +1,55 @@
+erDiagram
+    ZONE ||--o{ SENSOR_STATION : contains
+    SENSOR_STATION ||--o{ OBSERVATION : records
+    ZONE ||--o{ HEAT_RISK_ASSESSMENT : evaluated_in
+    STAKEHOLDER ||--o{ HEAT_RISK_ASSESSMENT : reviews
+    HEAT_RISK_ASSESSMENT ||--o{ INDICATOR_MAPPING : maps
+    SDG_INDICATOR ||--o{ INDICATOR_MAPPING : measured_by
+
+    ZONE {
+        int zone_id PK
+        string name
+        geometry geom
+        string land_cover_class
+        float impervious_ratio
+    }
+    SENSOR_STATION {
+        int station_id PK
+        int zone_id FK
+        geometry geom
+        string source_type
+        string status
+    }
+    OBSERVATION {
+        int obs_id PK
+        int station_id FK
+        datetime recorded_at
+        float temp_c
+        float humidity_pct
+        float lst_c
+    }
+    HEAT_RISK_ASSESSMENT {
+        int assessment_id PK
+        int zone_id FK
+        int stakeholder_id FK
+        date period_start
+        float uhi_delta_c
+        string risk_level
+    }
+    SDG_INDICATOR {
+        int indicator_id PK
+        string sdg_code
+        string target_code
+        string metric_name
+        string unit
+    }
+    STAKEHOLDER {
+        int stakeholder_id PK
+        string role_name
+        string organization
+        string access_scope
+    }
+    INDICATOR_MAPPING {
+        int assessment_id FK
+        int indicator_id FK
+    }

@@ -1,0 +1,38 @@
+classDiagram
+    class Zone {
+        -int zoneId
+        -string name
+        -string landCoverClass
+        -float imperviousRatio
+        +calcImperviousShare() float
+    }
+    class SensorStation {
+        -int stationId
+        -string sourceType
+        -string status
+        +isActive() bool
+    }
+    class Observation {
+        -int obsId
+        -datetime recordedAt
+        -float tempC
+        -float humidityPct
+        -float lstC
+    }
+    class HeatRiskAssessment {
+        -int assessmentId
+        -float uhiDeltaC
+        -string riskLevel
+        +computeUhiDelta() float
+        +classifyRisk() string
+    }
+    class SdgIndicator {
+        -string sdgCode
+        -string targetCode
+        -string metricName
+    }
+
+    Zone "1" --> "0..*" SensorStation : has
+    SensorStation "1" --> "0..*" Observation : logs
+    Zone "1" --> "0..*" HeatRiskAssessment : assessedBy
+    HeatRiskAssessment "*" --> "*" SdgIndicator : alignsWith

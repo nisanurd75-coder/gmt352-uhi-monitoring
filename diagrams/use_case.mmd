@@ -1,0 +1,19 @@
+flowchart LR
+    subgraph System["Beytepe UHI Monitoring System"]
+        UC1([Ingest Spatial & Sensor Data])
+        UC2([Compute UHI Delta & Risk Level])
+        UC3([Map to SDG 11 & 13 Indicators])
+        UC4([Query High-Risk Zones])
+        UC5([Export Report / Review Approval])
+    end
+
+    Admin[Campus Administration] --> UC4
+    Admin --> UC5
+    EnvUnit[Sustainability Unit] --> UC1
+    EnvUnit --> UC2
+    EnvUnit --> UC3
+    Researcher[Researchers] --> UC4
+    Student[Students] --> UC4
+
+    UC2 -.->|include| UC1
+    UC3 -.->|extend| UC2
