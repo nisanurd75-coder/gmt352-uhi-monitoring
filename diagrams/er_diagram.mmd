@@ -6,6 +6,10 @@ erDiagram
     HEAT_RISK_ASSESSMENT ||--o{ INDICATOR_MAPPING : maps
     SDG_INDICATOR ||--o{ INDICATOR_MAPPING : measured_by
 
+%% Ref: Akoglu & Acet (2023) - land_cover_class & impervious_ratio align with NDVI/LST zonal stats and 50 m park buffer logic.
+erDiagram
+    ZONE ||--o{ SENSOR_STATION : contains
+    ...
     ZONE {
         int zone_id PK
         string name
