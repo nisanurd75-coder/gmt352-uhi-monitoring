@@ -10,8 +10,17 @@ The workflow relies on non-personal open geospatial layers and spatially aggrega
 - **Mini-World:** Analysis polygons (`ZONE`) contain monitoring stations (`SENSOR_STATION`) that log time-series records (`OBSERVATION`), feeding periodic `HEAT_RISK_ASSESSMENT` outputs linked to `SDG_INDICATOR` metrics.
 - **Stakeholders:** Campus administration (intervention priority), sustainability/environment unit (indicator tracking), researchers (spatial analysis), and students (open reporting).
 
+## Remote Sensing & NDVI Map
+- **Study Area:** Hacettepe University Beytepe Campus, Ankara
+- **Data Source:** Copernicus Browser – Sentinel-2 L2A
+- **Acquisition Date:** July 29, 2026 (`0%` cloud cover)
+- **Format & Resolution:** 32-bit float GeoTIFF (`10 m/px`, `EPSG:32636` source / `EPSG:3857` project CRS)
+- **Software:** QGIS (visualization, bilinear resampling, print layout)
+
+![Hacettepe University Beytepe Campus – Sentinel-2 L2A NDVI Analysis](data/finalndvi.png)
+
 ## Repository Structure
-- `data/`: Real-world spatial datasets and exported layers
-- `diagrams/`: ER diagram and three supporting UML diagrams
-- `sql/`: Schema definitions, seed data scripts, and analytical queries
-- `report/`: Final report draft (max 10 pages)
+- `data/`: Real-world spatial datasets and exported layers (`2026-07-29-00_00_2026-07-29-23_59_Sentinel-2_L2A_NDVI.tiff`, `finalndvi.png`)
+- `diagrams/`: ER diagram and three supporting UML diagrams (Class, State Machine, Use Case)
+- `sql/`: Schema definitions (`01_schema.sql`), seed data scripts (`seed_data.py`, `seed_data.sql`), and analytical queries (`03_queries.sql`)
+- `report/`: Final report draft
