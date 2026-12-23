@@ -1,0 +1,205 @@
+"zone_id","name","land_cover_class","avg_temp_c","avg_lst_c","avg_uhi_delta_c"
+104,"Engineering Faculty Block Sector 104","Built-Up",29.64,34.62,6.74
+162,"Sports & Parking Basin Sector 162","Asphalt/Hardscape",34.34,40.58,6.71
+37,"Beytepe Central Plaza Sector 037","Impervious Urban",22.73,27.65,6.70
+190,"Beytepe Forest Edge Sector 190","Forest Canopy",19.34,24.76,6.68
+192,"Sports & Parking Basin Sector 192","Asphalt/Hardscape",34.53,39.97,6.60
+168,"Sports & Parking Basin Sector 168","Asphalt/Hardscape",22.53,25.51,6.57
+107,"Botanical & Meadow Corridor Sector 107","Vegetation",25.58,30.44,6.57
+184,"Beytepe Forest Edge Sector 184","Forest Canopy",25.91,27.42,6.48
+118,"Beytepe Forest Edge Sector 118","Forest Canopy",30.47,34.09,6.47
+154,"Beytepe Forest Edge Sector 154","Forest Canopy",35.87,42.72,6.45
+143,"Botanical & Meadow Corridor Sector 143","Vegetation",32.24,37.25,6.39
+196,"Beytepe Forest Edge Sector 196","Forest Canopy",26.43,31.37,6.35
+137,"Botanical & Meadow Corridor Sector 137","Vegetation",30.17,36.61,6.31
+129,"KYK Dormitory Area Sector 129","Mixed Urban",22.91,25.27,6.27
+70,"Beytepe Forest Edge Sector 070","Forest Canopy",32.66,37.31,6.26
+48,"Sports & Parking Basin Sector 048","Asphalt/Hardscape",29.94,33.02,6.17
+117,"KYK Dormitory Area Sector 117","Mixed Urban",30.57,36.15,6.11
+145,"Beytepe Central Plaza Sector 145","Impervious Urban",36.95,42.25,6.10
+75,"KYK Dormitory Area Sector 075","Mixed Urban",34.93,40.42,6.07
+124,"Beytepe Forest Edge Sector 124","Forest Canopy",29.16,35.49,6.04
+69,"KYK Dormitory Area Sector 069","Mixed Urban",26.17,32.26,5.99
+119,"Botanical & Meadow Corridor Sector 119","Vegetation",33.49,40.92,5.88
+44,"Engineering Faculty Block Sector 044","Built-Up",30.71,35.96,5.83
+200,"Engineering Faculty Block Sector 200","Built-Up",29.25,32.97,5.82
+22,"Beytepe Forest Edge Sector 022","Forest Canopy",32.49,37.48,5.78
+78,"Sports & Parking Basin Sector 078","Asphalt/Hardscape",33.37,37.10,5.74
+38,"Engineering Faculty Block Sector 038","Built-Up",24.56,28.69,5.67
+158,"Engineering Faculty Block Sector 158","Built-Up",24.54,28.50,5.61
+64,"Beytepe Forest Edge Sector 064","Forest Canopy",26.93,31.10,5.59
+151,"Beytepe Central Plaza Sector 151","Impervious Urban",32.68,39.53,5.56
+135,"KYK Dormitory Area Sector 135","Mixed Urban",30.92,35.04,5.54
+183,"KYK Dormitory Area Sector 183","Mixed Urban",28.81,33.81,5.49
+62,"Engineering Faculty Block Sector 062","Built-Up",24.86,29.64,5.47
+60,"Sports & Parking Basin Sector 060","Asphalt/Hardscape",27.56,31.11,5.42
+2,"Engineering Faculty Block Sector 002","Built-Up",27.05,30.71,5.41
+140,"Engineering Faculty Block Sector 140","Built-Up",33.67,36.48,5.39
+56,"Engineering Faculty Block Sector 056","Built-Up",31.16,33.78,5.38
+181,"Beytepe Central Plaza Sector 181","Impervious Urban",34.22,39.51,5.34
+79,"Beytepe Central Plaza Sector 079","Impervious Urban",26.27,32.69,5.31
+10,"Beytepe Forest Edge Sector 010","Forest Canopy",29.10,33.48,5.30
+68,"Engineering Faculty Block Sector 068","Built-Up",28.11,32.99,5.29
+88,"Beytepe Forest Edge Sector 088","Forest Canopy",27.65,33.76,5.28
+152,"Engineering Faculty Block Sector 152","Built-Up",28.85,36.42,5.21
+108,"Sports & Parking Basin Sector 108","Asphalt/Hardscape",30.79,36.00,5.21
+189,"KYK Dormitory Area Sector 189","Mixed Urban",26.69,31.55,5.16
+123,"KYK Dormitory Area Sector 123","Mixed Urban",36.55,41.73,5.12
+128,"Engineering Faculty Block Sector 128","Built-Up",31.74,37.27,5.09
+179,"Botanical & Meadow Corridor Sector 179","Vegetation",22.80,30.24,5.03
+71,"Botanical & Meadow Corridor Sector 071","Vegetation",31.07,34.79,5.01
+144,"Sports & Parking Basin Sector 144","Asphalt/Hardscape",29.86,37.26,4.99
+127,"Beytepe Central Plaza Sector 127","Impervious Urban",26.02,31.97,4.97
+202,"Beytepe Forest Edge Sector 202","Forest Canopy",27.55,29.33,4.96
+3,"KYK Dormitory Area Sector 003","Mixed Urban",27.80,32.72,4.94
+109,"Beytepe Central Plaza Sector 109","Impervious Urban",33.76,38.20,4.93
+18,"Sports & Parking Basin Sector 018","Asphalt/Hardscape",25.03,30.62,4.89
+103,"Beytepe Central Plaza Sector 103","Impervious Urban",34.76,40.79,4.84
+141,"KYK Dormitory Area Sector 141","Mixed Urban",24.36,28.31,4.84
+55,"Beytepe Central Plaza Sector 055","Impervious Urban",23.10,27.41,4.79
+99,"KYK Dormitory Area Sector 099","Mixed Urban",28.91,34.10,4.76
+11,"Botanical & Meadow Corridor Sector 011","Vegetation",29.67,35.39,4.76
+4,"Beytepe Forest Edge Sector 004","Forest Canopy",29.67,35.00,4.75
+186,"Sports & Parking Basin Sector 186","Asphalt/Hardscape",22.59,28.03,4.73
+19,"Beytepe Central Plaza Sector 019","Impervious Urban",32.84,37.42,4.65
+165,"KYK Dormitory Area Sector 165","Mixed Urban",23.34,26.20,4.59
+161,"Botanical & Meadow Corridor Sector 161","Vegetation",34.54,36.81,4.58
+20,"Engineering Faculty Block Sector 020","Built-Up",34.88,38.72,4.51
+180,"Sports & Parking Basin Sector 180","Asphalt/Hardscape",25.00,29.33,4.48
+197,"Botanical & Meadow Corridor Sector 197","Vegetation",26.73,30.87,4.45
+187,"Beytepe Central Plaza Sector 187","Impervious Urban",25.33,30.28,4.43
+112,"Beytepe Forest Edge Sector 112","Forest Canopy",25.45,30.76,4.41
+77,"Botanical & Meadow Corridor Sector 077","Vegetation",27.99,34.19,4.37
+173,"Botanical & Meadow Corridor Sector 173","Vegetation",22.96,27.89,4.34
+66,"Sports & Parking Basin Sector 066","Asphalt/Hardscape",23.45,30.73,4.33
+193,"Beytepe Central Plaza Sector 193","Impervious Urban",28.78,31.90,4.32
+58,"Beytepe Forest Edge Sector 058","Forest Canopy",26.12,28.77,4.29
+13,"Beytepe Central Plaza Sector 013","Impervious Urban",28.78,33.98,4.27
+5,"Botanical & Meadow Corridor Sector 005","Vegetation",30.51,36.60,4.22
+133,"Beytepe Central Plaza Sector 133","Impervious Urban",29.33,33.00,4.22
+170,"Engineering Faculty Block Sector 170","Built-Up",35.11,41.15,4.21
+134,"Engineering Faculty Block Sector 134","Built-Up",32.03,37.60,4.17
+34,"Beytepe Forest Edge Sector 034","Forest Canopy",25.14,30.29,4.17
+15,"KYK Dormitory Area Sector 015","Mixed Urban",26.89,32.21,4.15
+31,"Beytepe Central Plaza Sector 031","Impervious Urban",30.91,34.10,4.13
+157,"Beytepe Central Plaza Sector 157","Impervious Urban",27.25,32.50,4.11
+167,"Botanical & Meadow Corridor Sector 167","Vegetation",27.35,32.36,4.04
+90,"Sports & Parking Basin Sector 090","Asphalt/Hardscape",35.79,42.61,4.00
+175,"Beytepe Central Plaza Sector 175","Impervious Urban",23.30,25.07,3.97
+23,"Botanical & Meadow Corridor Sector 023","Vegetation",21.69,27.29,3.95
+57,"KYK Dormitory Area Sector 057","Mixed Urban",33.70,39.89,3.93
+24,"Sports & Parking Basin Sector 024","Asphalt/Hardscape",27.43,32.09,3.92
+81,"KYK Dormitory Area Sector 081","Mixed Urban",27.97,33.38,3.92
+150,"Sports & Parking Basin Sector 150","Asphalt/Hardscape",28.77,32.63,3.85
+35,"Botanical & Meadow Corridor Sector 035","Vegetation",33.61,37.41,3.83
+97,"Beytepe Central Plaza Sector 097","Impervious Urban",29.69,34.45,3.82
+113,"Botanical & Meadow Corridor Sector 113","Vegetation",28.47,31.63,3.74
+156,"Sports & Parking Basin Sector 156","Asphalt/Hardscape",34.57,39.84,3.66
+1,"Beytepe Central Plaza Sector 001","Impervious Urban",31.89,37.46,3.64
+80,"Engineering Faculty Block Sector 080","Built-Up",31.99,38.16,3.64
+36,"Sports & Parking Basin Sector 036","Asphalt/Hardscape",32.36,38.71,3.64
+201,"KYK Dormitory Area Sector 201","Mixed Urban",33.46,37.07,3.57
+46,"Beytepe Forest Edge Sector 046","Forest Canopy",27.49,32.08,3.56
+91,"Beytepe Central Plaza Sector 091","Impervious Urban",27.79,30.52,3.43
+153,"KYK Dormitory Area Sector 153","Mixed Urban",32.12,37.34,3.43
+7,"Beytepe Central Plaza Sector 007","Impervious Urban",30.61,35.42,3.40
+28,"Beytepe Forest Edge Sector 028","Forest Canopy",27.05,30.44,3.36
+42,"Sports & Parking Basin Sector 042","Asphalt/Hardscape",27.41,30.59,3.34
+6,"Sports & Parking Basin Sector 006","Asphalt/Hardscape",29.21,34.99,3.26
+203,"Botanical & Meadow Corridor Sector 203","Vegetation",30.76,35.25,3.26
+61,"Beytepe Central Plaza Sector 061","Impervious Urban",31.94,37.62,3.21
+146,"Engineering Faculty Block Sector 146","Built-Up",34.54,39.73,3.21
+27,"KYK Dormitory Area Sector 027","Mixed Urban",26.09,31.86,3.19
+182,"Engineering Faculty Block Sector 182","Built-Up",36.60,40.75,3.18
+147,"KYK Dormitory Area Sector 147","Mixed Urban",20.99,25.50,3.16
+94,"Beytepe Forest Edge Sector 094","Forest Canopy",28.02,32.50,3.16
+54,"Sports & Parking Basin Sector 054","Asphalt/Hardscape",27.23,31.39,3.15
+159,"KYK Dormitory Area Sector 159","Mixed Urban",30.88,39.20,3.15
+67,"Beytepe Central Plaza Sector 067","Impervious Urban",23.93,28.64,3.14
+40,"Beytepe Forest Edge Sector 040","Forest Canopy",23.06,28.56,3.13
+115,"Beytepe Central Plaza Sector 115","Impervious Urban",29.82,37.30,3.06
+21,"KYK Dormitory Area Sector 021","Mixed Urban",24.50,28.79,3.04
+93,"KYK Dormitory Area Sector 093","Mixed Urban",32.31,37.59,3.03
+43,"Beytepe Central Plaza Sector 043","Impervious Urban",23.40,28.67,3.02
+195,"KYK Dormitory Area Sector 195","Mixed Urban",30.48,35.94,3.02
+53,"Botanical & Meadow Corridor Sector 053","Vegetation",24.99,31.15,3.01
+86,"Engineering Faculty Block Sector 086","Built-Up",25.46,30.35,2.99
+25,"Beytepe Central Plaza Sector 025","Impervious Urban",28.89,33.11,2.97
+51,"KYK Dormitory Area Sector 051","Mixed Urban",30.56,33.17,2.93
+160,"Beytepe Forest Edge Sector 160","Forest Canopy",22.76,29.34,2.92
+16,"Beytepe Forest Edge Sector 016","Forest Canopy",25.12,28.89,2.86
+50,"Engineering Faculty Block Sector 050","Built-Up",28.99,34.81,2.84
+149,"Botanical & Meadow Corridor Sector 149","Vegetation",28.83,34.26,2.84
+102,"Sports & Parking Basin Sector 102","Asphalt/Hardscape",28.02,31.82,2.82
+72,"Sports & Parking Basin Sector 072","Asphalt/Hardscape",33.11,37.84,2.82
+33,"KYK Dormitory Area Sector 033","Mixed Urban",28.73,33.78,2.81
+73,"Beytepe Central Plaza Sector 073","Impervious Urban",21.32,25.17,2.79
+120,"Sports & Parking Basin Sector 120","Asphalt/Hardscape",27.33,32.28,2.77
+178,"Beytepe Forest Edge Sector 178","Forest Canopy",23.62,29.34,2.75
+122,"Engineering Faculty Block Sector 122","Built-Up",29.29,34.09,2.72
+126,"Sports & Parking Basin Sector 126","Asphalt/Hardscape",24.47,28.62,2.72
+116,"Engineering Faculty Block Sector 116","Built-Up",32.21,37.05,2.71
+87,"KYK Dormitory Area Sector 087","Mixed Urban",26.47,30.16,2.69
+164,"Engineering Faculty Block Sector 164","Built-Up",31.00,36.92,2.69
+52,"Beytepe Forest Edge Sector 052","Forest Canopy",33.24,37.99,2.67
+131,"Botanical & Meadow Corridor Sector 131","Vegetation",29.65,33.17,2.65
+49,"Beytepe Central Plaza Sector 049","Impervious Urban",29.90,36.19,2.63
+98,"Engineering Faculty Block Sector 098","Built-Up",26.25,30.68,2.61
+121,"Beytepe Central Plaza Sector 121","Impervious Urban",21.95,27.24,2.56
+139,"Beytepe Central Plaza Sector 139","Impervious Urban",30.18,33.60,2.55
+30,"Sports & Parking Basin Sector 030","Asphalt/Hardscape",28.09,33.30,2.49
+14,"Engineering Faculty Block Sector 014","Built-Up",29.20,32.43,2.48
+166,"Beytepe Forest Edge Sector 166","Forest Canopy",30.29,36.72,2.48
+32,"Engineering Faculty Block Sector 032","Built-Up",28.24,33.53,2.48
+172,"Beytepe Forest Edge Sector 172","Forest Canopy",28.17,33.88,2.46
+96,"Sports & Parking Basin Sector 096","Asphalt/Hardscape",28.49,33.27,2.45
+132,"Sports & Parking Basin Sector 132","Asphalt/Hardscape",24.60,29.06,2.43
+130,"Beytepe Forest Edge Sector 130","Forest Canopy",30.64,36.22,2.43
+95,"Botanical & Meadow Corridor Sector 095","Vegetation",25.68,32.31,2.39
+63,"KYK Dormitory Area Sector 063","Mixed Urban",23.66,28.20,2.29
+26,"Engineering Faculty Block Sector 026","Built-Up",29.69,35.07,2.27
+65,"Botanical & Meadow Corridor Sector 065","Vegetation",26.20,31.13,2.25
+171,"KYK Dormitory Area Sector 171","Mixed Urban",31.20,38.46,2.20
+92,"Engineering Faculty Block Sector 092","Built-Up",28.30,32.87,2.19
+138,"Sports & Parking Basin Sector 138","Asphalt/Hardscape",34.02,42.29,2.17
+191,"Botanical & Meadow Corridor Sector 191","Vegetation",35.33,42.66,2.15
+9,"KYK Dormitory Area Sector 009","Mixed Urban",24.91,28.50,2.02
+177,"KYK Dormitory Area Sector 177","Mixed Urban",32.58,38.80,1.99
+155,"Botanical & Meadow Corridor Sector 155","Vegetation",24.29,30.61,1.98
+47,"Botanical & Meadow Corridor Sector 047","Vegetation",28.40,33.41,1.92
+111,"KYK Dormitory Area Sector 111","Mixed Urban",34.72,37.82,1.92
+105,"KYK Dormitory Area Sector 105","Mixed Urban",31.70,36.35,1.86
+142,"Beytepe Forest Edge Sector 142","Forest Canopy",30.50,36.97,1.85
+85,"Beytepe Central Plaza Sector 085","Impervious Urban",31.03,36.99,1.85
+17,"Botanical & Meadow Corridor Sector 017","Vegetation",27.72,32.83,1.81
+198,"Sports & Parking Basin Sector 198","Asphalt/Hardscape",24.04,32.19,1.80
+29,"Botanical & Meadow Corridor Sector 029","Vegetation",29.92,34.69,1.80
+204,"Sports & Parking Basin Sector 204","Asphalt/Hardscape",24.93,29.52,1.79
+194,"Engineering Faculty Block Sector 194","Built-Up",27.94,33.76,1.72
+45,"KYK Dormitory Area Sector 045","Mixed Urban",36.76,41.52,1.71
+125,"Botanical & Meadow Corridor Sector 125","Vegetation",34.03,38.93,1.70
+8,"Engineering Faculty Block Sector 008","Built-Up",33.04,39.83,1.59
+84,"Sports & Parking Basin Sector 084","Asphalt/Hardscape",27.10,31.38,1.50
+136,"Beytepe Forest Edge Sector 136","Forest Canopy",23.19,30.94,1.44
+188,"Engineering Faculty Block Sector 188","Built-Up",30.86,36.78,1.44
+59,"Botanical & Meadow Corridor Sector 059","Vegetation",28.80,34.59,1.32
+82,"Beytepe Forest Edge Sector 082","Forest Canopy",29.21,31.76,1.29
+39,"KYK Dormitory Area Sector 039","Mixed Urban",25.26,31.16,1.24
+199,"Beytepe Central Plaza Sector 199","Impervious Urban",28.57,35.17,1.22
+74,"Engineering Faculty Block Sector 074","Built-Up",32.37,35.72,1.18
+163,"Beytepe Central Plaza Sector 163","Impervious Urban",28.67,36.05,1.16
+114,"Sports & Parking Basin Sector 114","Asphalt/Hardscape",28.94,32.63,1.12
+76,"Beytepe Forest Edge Sector 076","Forest Canopy",29.71,36.35,1.03
+100,"Beytepe Forest Edge Sector 100","Forest Canopy",28.05,31.33,1.01
+169,"Beytepe Central Plaza Sector 169","Impervious Urban",26.28,33.15,1.00
+89,"Botanical & Meadow Corridor Sector 089","Vegetation",26.74,33.20,0.97
+174,"Sports & Parking Basin Sector 174","Asphalt/Hardscape",31.92,37.36,0.96
+101,"Botanical & Meadow Corridor Sector 101","Vegetation",33.49,39.65,0.75
+12,"Sports & Parking Basin Sector 012","Asphalt/Hardscape",30.14,35.32,0.70
+148,"Beytepe Forest Edge Sector 148","Forest Canopy",21.36,26.25,0.70
+185,"Botanical & Meadow Corridor Sector 185","Vegetation",38.71,43.29,0.68
+106,"Beytepe Forest Edge Sector 106","Forest Canopy",28.08,32.66,0.65
+83,"Botanical & Meadow Corridor Sector 083","Vegetation",31.93,37.85,0.61
+176,"Engineering Faculty Block Sector 176","Built-Up",24.97,28.70,0.60
+110,"Engineering Faculty Block Sector 110","Built-Up",29.69,34.77,0.52
+41,"Botanical & Meadow Corridor Sector 041","Vegetation",23.78,28.29,0.51
