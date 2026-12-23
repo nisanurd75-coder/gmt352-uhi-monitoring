@@ -3,37 +3,58 @@ classDiagram
     class Zone {
         -int zoneId
         -string name
+        -geometry geom
         -string landCoverClass
         -float imperviousRatio
         +calcImperviousShare() float
     }
+
     class SensorStation {
         -int stationId
+        -int zoneId
+        -geometry geom
         -string sourceType
         -string status
         +isActive() bool
     }
+
     class Observation {
         -int obsId
+        -int stationId
         -datetime recordedAt
         -float tempC
         -float humidityPct
         -float lstC
     }
+
     class HeatRiskAssessment {
         -int assessmentId
+        -int zoneId
+        -int stakeholderId
+        -date periodStart
         -float uhiDeltaC
         -string riskLevel
         +computeUhiDelta() float
         +classifyRisk() string
     }
+
+    class Stakeholder {
+        -int stakeholderId
+        -string roleName
+        -string organization
+        -string accessScope
+    }
+
     class SdgIndicator {
+        -int indicatorId
         -string sdgCode
         -string targetCode
         -string metricName
+        -string unit
     }
 
     Zone "1" --> "0..*" SensorStation : has
-    SensorStation "1" --> "0..*" Observation : logs
     Zone "1" --> "0..*" HeatRiskAssessment : assessedBy
+    SensorStation "1" --> "0..*" Observation : logs
+    Stakeholder "1" --> "0..*" HeatRiskAssessment : reviews
     HeatRiskAssessment "*" --> "*" SdgIndicator : alignsWith
