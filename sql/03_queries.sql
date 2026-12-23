@@ -60,3 +60,41 @@ FROM stakeholder st
 LEFT JOIN heat_risk_assessment h ON h.stakeholder_id = st.stakeholder_id
 GROUP BY st.role_name, st.organization
 ORDER BY assessment_count DESC;
+
+-- =====================================================================
+-- Ref: Akoglu & Acet (2023) - Green vs. Impervious Zone LST & UHI Delta
+-- Compares mean LST and UHI delta across land_cover_class categories
+-- =====================================================================
+SELECT
+    z.land_cover_class,
+    COUNT(DISTINCT z.zone_id) AS zone_count,
+    ROUND(AVG(z.impervious_ratio)::numeric, 2) AS avg_impervious_ratio,
+    ROUND(AVG(o.lst_c)::numeric, 2) AS avg_lst_c,
+    ROUND(AVG(o.temp_c)::numeric, 2) AS avg_temp_c,
+    ROUND(AVG(h.uhi_delta_c)::numeric, 2) AS avg_uhi_delta_c
+FROM zone z
+LEFT JOIN sensor_station s ON s.zone_id = z.zone_id
+LEFT JOIN observation o ON o.station_id = s.station_id
+LEFT JOIN heat_risk_assessment h ON h.zone_id = z.zone_id
+GROUP BY z.land_cover_class
+ORDER BY avg_lst_c DESC NULLS LAST;
+
+-- =====================================================================
+-- Ref: Akoglu & Acet (2023) - 50 m Park Buffer Cooling Effect (PostGIS)
+-- Finds stations within 50 m of green/park zones (uses geography for meters)
+-- =====================================================================
+SELECT
+    park.name AS park_zone,
+    s.station_id,
+    ROUND(ST_Distance(park.geom::geography, s.geom::geography)::numeric, 1) AS dist_to_park_m,
+    ROUND(AVG(o.lst_c)::numeric, 2) AS avg_lst_c
+FROM zone park
+JOIN sensor_station s
+  ON ST_DWithin(park.geom::geography, s.geom::geography, 50)
+JOIN observation o
+  ON o.station_id = s.station_id
+WHERE park.land_cover_class ILIKE '%park%'
+   OR park.land_cover_class ILIKE '%green%'
+   OR park.land_cover_class ILIKE '%forest%'
+GROUP BY park.name, s.station_id, park.geom, s.geom
+ORDER BY dist_to_park_m ASC;
